@@ -1,5 +1,11 @@
 # Causal dip ladder
 
+[![make.fun](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/EKXr/btc-race-24h-1201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/EKXr/btc-race-24h-1201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+
+[Bounty page](https://make.fun/bounty/btc-race-24h-20261201-1800).
+
 Anchor: `makefun anchor 228da9f8c29300585e5cb7868006a1f6082e8801 round 34450124`.
 
 Uses only bars and confirmed fills received over the replay protocol. No external data,
